@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SimpleCalc_112685</string>
+    <!-- só percebi na pratica 2 que não precisava colocar isso aqui, pois não tem tradução em outras línguas, por isso a diferença entre as 2 atividades -->
+    <string name="sum">+</string>
+    <string name="sub">-</string>
+    <string name="div">/</string>
+    <string name="prod">*</string>
+    <!-- . -->
+    <string name="text1">Valor 1:</string>
+    <string name="text2">Valor 2:</string>
+    <string name="result">Resultado:</string>
+    <string name="error">Resultado: Erro! Divisão por 0 identificada!</string>
+</resources>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    
+    <TextView
+        android:id="@+id/textNum1"
+        android:layout_width="316dp"
+        android:layout_height="30dp"
+        android:layout_alignBottom="@id/btnSoma"
+        android:layout_marginBottom="400dp"
+        android:layout_alignStart="@id/btnSoma"
+        android:text="@string/text1"
+        android:textSize="18sp"
+        android:fontFamily="@font/jetbrains_font"/>
+
+    <EditText
+        android:id="@+id/editTextNum1"
+        android:layout_width="316dp"
+        android:layout_height="50dp"
+        android:layout_alignTop="@id/textNum1"
+        android:layout_marginTop="40dp"
+        android:layout_alignStart="@id/textNum1"
+        android:background="@android:drawable/edit_text"
+        android:fontFamily="@font/jetbrains_font"/>
+
+    <TextView
+        android:id="@+id/textNum2"
+        android:layout_width="316dp"
+        android:layout_height="30dp"
+        android:layout_alignTop="@id/textNum1"
+        android:layout_marginTop="150dp"
+        android:layout_alignStart="@id/btnSoma"
+        android:text="@string/text2"
+        android:textSize="18sp"
+        android:fontFamily="@font/jetbrains_font"/>
+
+    <EditText
+        android:id="@+id/editTextNum2"
+        android:layout_width="316dp"
+        android:layout_height="50dp"
+        android:layout_alignTop="@id/textNum2"
+        android:layout_marginTop="40dp"
+        android:layout_alignStart="@id/textNum2"
+        android:background="@android:drawable/edit_text"
+        android:fontFamily="@font/jetbrains_font"/>
+
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="316dp"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/btnSoma"
+        android:layout_alignTop="@id/btnSoma"
+        android:layout_marginTop="100dp"
+        android:text="@string/result"
+        android:textSize="18sp"
+        android:fontFamily="@font/jetbrains_font"
+        android:textAlignment="center" />
+
+    <Button
+        android:id="@+id/btnSoma"
+        android:fontFamily="@font/jetbrains_font"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginBottom="250dp"
+        android:layout_marginStart="50dp"
+        android:backgroundTint="@color/grey"
+        android:text="@string/sum" />
+
+    <Button
+        android:id="@+id/btnSub"
+        android:fontFamily="@font/jetbrains_font"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/btnSoma"
+        android:layout_alignTop="@id/btnSoma"
+        android:layout_marginStart="3dp"
+        android:backgroundTint="@color/grey"
+        android:text="@string/sub"/>
+
+    <Button
+        android:id="@+id/btnProd"
+        android:fontFamily="@font/jetbrains_font"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/btnSub"
+        android:layout_alignTop="@id/btnSub"
+        android:layout_marginStart="30dp"
+        android:backgroundTint="@color/grey"
+        android:text="@string/prod" />
+
+    <Button
+        android:id="@+id/btnDiv"
+        android:fontFamily="@font/jetbrains_font"
+        android:layout_width="70dp"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/btnProd"
+        android:layout_alignTop="@id/btnProd"
+        android:layout_marginStart="3dp"
+        android:backgroundTint="@color/grey"
+        android:text="@string/div"/>
+
+
+</RelativeLayout>
